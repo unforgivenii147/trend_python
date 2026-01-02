@@ -1,0 +1,51 @@
+python repos with most stars in last 30 days
+zai-org/Open-AutoGLM	An Open Phone Agent Model & Framework. Unlocking the AI Phone for Everyone	public	2025-12-18T11:00:17Z
+karpathy/llm-council	LLM Council works together to answer your hardest questions	public	2025-12-18T11:01:55Z
+Tongyi-MAI/Z-Image		public	2025-12-18T11:01:19Z
+Anionex/banana-slides	一个基于nano banana pro🍌的原生AI PPT生成应用，迈向真正的＂Vibe PPT＂; 支持上传任意模板图片；上传任意素材&智能解析；一句话/大纲/页面描述自动生成PPT；口头修改指定区域、一键导出 - An AI-native PPT generator based on nano banana pro🍌	public	2025-12-18T11:02:23Z
+HisMax/RedInk	红墨 - 基于🍌Nano Banana Pro🍌 的一站式小红书图文生成器 《一句话一张图片生成小红书图文》 Red Ink - A one-stop Xiaohongshu image-and-text generator based on the 🍌Nano Banana Pro🍌, "One Sentence, One Image: Generate Xiaohongshu Text and Images."	public	2025-12-18T10:41:11Z
+IAmTomShaw/f1-race-replay	An interactive Formula 1 race visualisation and data analysis tool built with Python! 🏎️	public	2025-12-18T10:59:20Z
+apple/ml-sharp	Sharp Monocular View Synthesis in Less Than a Second	public	2025-12-18T11:03:38Z
+HKUDS/Paper2Slides	"Paper2Slides: From Paper to Presentation in One Click"	public	2025-12-18T10:52:41Z
+assetnote/react2shell-scanner	High Fidelity Detection Mechanism for RSC/Next.js RCE (CVE-2025-55182 & CVE-2025-66478)	public	2025-12-18T09:42:08Z
+mistralai/mistral-vibe	Minimal CLI coding agent by Mistral	public	2025-12-18T10:45:11Z
+Tencent-Hunyuan/HunyuanVideo-1.5	HunyuanVideo-1.5: A leading lightweight video generation model	public	2025-12-18T10:26:50Z
+deepseek-ai/DeepSeek-Math-V2		public	2025-12-17T16:23:33Z
+byJoey/ech-wk		public	2025-12-18T10:50:42Z
+stepfun-ai/gelab-zero	GELab: GUI Exploration Lab. One of the best GUI agent solutions in the galaxy, built by the StepFun-GELab team and powered by Step’s research capabilities.	public	2025-12-18T11:01:19Z
+PastKing/tgbot-verify	一个基于 Python Telegram Bot 的自动化认证工具，能够自动完成 SheerID 平台的学生/教师身份验证流程。	public	2025-12-18T10:38:44Z
+microsoft/TRELLIS.2	Native and Compact Structured Latents for 3D Generation	public	2025-12-18T11:00:42Z
+nextlevelbuilder/ui-ux-pro-max-skill	An AI SKILL that provide design intelligence for building professional UI/UX multiple platforms	public	2025-12-18T08:58:18Z
+msanft/CVE-2025-55182	Explanation and full RCE PoC for CVE-2025-55182	public	2025-12-18T09:26:45Z
+black-forest-labs/flux2	Official inference repo for FLUX.2 models	public	2025-12-18T07:54:05Z
+Gururagavendra/gmail-cleaner	web based GUI to cleanup gmail delete, mark as read, unsubsribe from uncessary things u dont like	public	2025-12-18T10:08:09Z
+actionstatelabs/android-action-kernel		public	2025-12-18T10:37:57Z
+Alibaba-Quark/LiveAvatar	Implementation of "Live Avatar: Streaming Real-time Audio-Driven Avatar Generation with Infinite Length"	public	2025-12-18T04:54:18Z
+gavrielc/Nano-PDF	Edit PDF files with Nano Banana	public	2025-12-18T08:50:04Z
+tombcato/clash-ip-checker	🤖Automated node IP risk checking and tagging tool for Clash (适用于 Clash 代理的自动化节点 IP 风险检查并重命名标记工具)	public	2025-12-18T10:46:21Z
+mshumer/autonomous-researcher		public	2025-12-17T19:32:27Z
+zai-org/GLM-TTS	GLM-TTS: Controllable & Emotion-Expressive Zero-shot TTS with Multi-Reward Reinforcement Learning	public	2025-12-18T10:23:39Z
+open-gigaai/giga-world-0	GigaWorld-0: World Models as Data Engine to Empower Embodied AI	public	2025-12-18T09:32:31Z
+Maxteabag/sqlit	A user friendly TUI for SQL databases. Written in python. Supports SQL server, Mysql, PostreSQL and SQLite, Turso and more.	public	2025-12-18T11:01:03Z
+ZiHuixi/QQgroup-annual-report-analyzer	一个用于分析QQ群聊记录并生成年度热词报告的工具。支持热词发现、趣味统计、可视化报告生成等功能。	public	2025-12-18T09:35:56Z
+huggingface/skills		public	2025-12-18T10:28:43Z
+Gen-Verse/LatentMAS	Latent Collaboration in Multi-Agent Systems	public	2025-12-18T08:14:38Z
+zai-org/GLM-ASR	GLM-ASR-Nano: A robust, open-source speech recognition model with 1.5B parameters	public	2025-12-18T08:23:00Z
+thu-ml/TurboDiffusion	TurboDiffusion: 100–200× Acceleration for Video Diffusion Models	public	2025-12-18T10:49:08Z
+GVCLab/PersonaLive	PersonaLive! : Expressive Portrait Image Animation for Live Streaming	public	2025-12-18T10:49:16Z
+TheSmallHanCat/flow2api	无限次数的banana pro！逆向账号池，支持负载均衡、AT自动刷新、缓存策略、代理等	public	2025-12-18T09:28:53Z
+MCG-NJU/SteadyDancer	SteadyDancer: Harmonized and Coherent Human Image Animation with First-Frame Preservation	public	2025-12-18T04:51:53Z
+ArcadeAI/blueprint-mcp	Diagram generation for understanding codebases and system architecture using Nano Banana Pro.	public	2025-12-15T18:57:04Z
+deepseek-ai/LPLB	An early research stage expert-parallel load balancer for MoE models based on linear programming.	public	2025-12-18T03:42:44Z
+meituan-longcat/LongCat-Image		public	2025-12-18T09:43:46Z
+Tencent-Hunyuan/HY-WorldPlay	WorldPlay: Interactive World Modeling with Real-Time Latency and Geometric Consistency	public	2025-12-18T10:57:52Z
+karpathy/hn-time-capsule	Analyzing Hacker News discussions from a decade ago in hindsight with LLMs	public	2025-12-18T07:49:17Z
+ali-vilab/Wan-Move	[NeurIPS 2025] Wan-Move: Motion-controllable Video Generation via Latent Trajectory Guidance	public	2025-12-18T10:06:49Z
+miiot/micam	🎦 Micam 是一个专为小米摄像头设计的 RTSP 桥接服务(非官方)，能够将小米摄像头的视频流本地转推到RTSP服务器，支持接入 HomeAssistant、Go2rtc、Frigate、Scrypted、Homekit 等多种NVR和智能家居系统。该项目采用 Docker Compose 快速部署方案，基于小米官方的Miloco，并集成Go2rtc实现RTSP流服务，无需GPU即可运行，使小米摄像头能与各类主流智能家居平台无缝集成。	public	2025-12-18T06:39:03Z
+FunAudioLLM/Fun-ASR	Fun-ASR is an end-to-end speech recognition large model launched by Tongyi Lab.	public	2025-12-18T11:03:38Z
+chr15m/runprompt	Run LLM prompts from your shell	public	2025-12-17T05:31:56Z
+NVlabs/ToolOrchestra	ToolOrchestra is an end-to-end RL training framework for orchestrating tools and agentic workflows.	public	2025-12-18T07:31:58Z
+eliasjudin/oai-skills	The contents of /home/oai/skills in ChatGPT's code interpreter environment	public	2025-12-18T10:22:48Z
+ssj9596/One-to-All-Animation	One-to-All Animation: Alignment-Free Character Animation and Image Pose Transfer	public	2025-12-18T10:55:02Z
+HKUDS/AnyTool	"AnyTool: Universal Tool-Use Layer for AI Agents"	public	2025-12-18T10:40:13Z
+leggedrobotics/robotic_world_model	Repository for our paper: Robotic World Model: A Neural Network Simulator for Robust Policy Optimization in Robotics	public	2025-12-18T07:43:58Z

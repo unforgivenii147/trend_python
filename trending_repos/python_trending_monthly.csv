@@ -1,0 +1,20 @@
+name,url,description,stars,language,timeframe
+exo-explore/exo,https://github.com/exo-explore/exo,Run your own AI cluster at home with everyday devices 📱💻 🖥️⌚,"39,144",Python,monthly
+resemble-ai/chatterbox,https://github.com/resemble-ai/chatterbox,SoTA open-source TTS,"20,068",Python,monthly
+datawhalechina/hello-agents,https://github.com/datawhalechina/hello-agents,📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程,"13,692",Python,monthly
+anthropics/claude-quickstarts,https://github.com/anthropics/claude-quickstarts,A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API,"13,079",Python,monthly
+vllm-project/vllm-omni,https://github.com/vllm-project/vllm-omni,A framework for efficient model inference with omni-modality models,"1,912",Python,monthly
+anthropics/skills,https://github.com/anthropics/skills,Public repository for Agent Skills,"31,231",Python,monthly
+virattt/ai-hedge-fund,https://github.com/virattt/ai-hedge-fund,An AI Hedge Fund Team,"44,306",Python,monthly
+trustedsec/social-engineer-toolkit,https://github.com/trustedsec/social-engineer-toolkit,The Social-Engineer Toolkit (SET) repository from TrustedSec - All new versions of SET will be deployed here.,"14,287",Python,monthly
+astral-sh/ty,https://github.com/astral-sh/ty,"An extremely fast Python type checker and language server, written in Rust.","16,014",Python,monthly
+FunAudioLLM/CosyVoice,https://github.com/FunAudioLLM/CosyVoice,"Multi-lingual large voice generation model, providing inference, training and deployment full-stack ability.","18,666",Python,monthly
+OpenBMB/VoxCPM,https://github.com/OpenBMB/VoxCPM,VoxCPM: Tokenizer-Free TTS for Context-Aware Speech Generation and True-to-Life Voice Cloning,"3,206",Python,monthly
+langgenius/dify,https://github.com/langgenius/dify,Production-ready platform for agentic workflow development.,"124,306",Python,monthly
+yichuan-w/LEANN,https://github.com/yichuan-w/LEANN,"RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100% private RAG application on your personal device.","7,646",Python,monthly
+xerrors/Yuxi-Know,https://github.com/xerrors/Yuxi-Know,"结合LightRAG 知识库的知识图谱智能体平台。 An agent platform that integrates a LightRAG knowledge base and knowledge graphs. Build with LangChain v1 + Vue + FastAPI, support DeepAgents、MinerU PDF、Neo4j 、MCP.","3,685",Python,monthly
+comfyanonymous/ComfyUI,https://github.com/comfyanonymous/ComfyUI,"The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface.","98,714",Python,monthly
+Polymarket/agents,https://github.com/Polymarket/agents,Trade autonomously on Polymarket using AI Agents,"1,305",Python,monthly
+Polymarket/py-clob-client,https://github.com/Polymarket/py-clob-client,Python client for the Polymarket CLOB,550,Python,monthly
+ostris/ai-toolkit,https://github.com/ostris/ai-toolkit,The ultimate training toolkit for finetuning diffusion models,"8,679",Python,monthly
+GoogleCloudPlatform/agent-starter-pack,https://github.com/GoogleCloudPlatform/agent-starter-pack,"Ship AI Agents to Google Cloud in minutes, not months. Production-ready templates with built-in CI/CD, evaluation, and observability.","5,379",Python,monthly

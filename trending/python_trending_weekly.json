@@ -1,0 +1,111 @@
+[{
+    "name": "microsoft/VibeVoice",
+    "url": "https://github.com/microsoft/VibeVoice",
+    "description": "Open-Source Frontier Voice AI",
+    "stars": "18,198",
+    "language": "Python",
+    "timeframe": "weekly"
+}, {
+    "name": "NVIDIA/cutile-python",
+    "url": "https://github.com/NVIDIA/cutile-python",
+    "description":
+    "cuTile is a programming model for writing parallel kernels for NVIDIA GPUs",
+    "stars": "1,550",
+    "language": "Python",
+    "timeframe": "weekly"
+}, {
+    "name": "datawhalechina/hello-agents",
+    "url": "https://github.com/datawhalechina/hello-agents",
+    "description":
+    "\ud83d\udcda \u300a\u4ece\u96f6\u5f00\u59cb\u6784\u5efa\u667a\u80fd\u4f53\u300b\u2014\u2014\u4ece\u96f6\u5f00\u59cb\u7684\u667a\u80fd\u4f53\u539f\u7406\u4e0e\u5b9e\u8df5\u6559\u7a0b",
+    "stars": "9,773",
+    "language": "Python",
+    "timeframe": "weekly"
+}, {
+    "name": "srbhr/Resume-Matcher",
+    "url": "https://github.com/srbhr/Resume-Matcher",
+    "description":
+    "Improve your resumes with Resume Matcher. Get insights, keyword suggestions and tune your resumes to job descriptions.",
+    "stars": "25,031",
+    "language": "Python",
+    "timeframe": "weekly"
+}, {
+    "name": "anthropics/claude-quickstarts",
+    "url": "https://github.com/anthropics/claude-quickstarts",
+    "description":
+    "A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API",
+    "stars": "12,327",
+    "language": "Python",
+    "timeframe": "weekly"
+}, {
+    "name": "strands-agents/sdk-python",
+    "url": "https://github.com/strands-agents/sdk-python",
+    "description":
+    "A model-driven approach to building AI agents in just a few lines of code.",
+    "stars": "4,528",
+    "language": "Python",
+    "timeframe": "weekly"
+}, {
+    "name": "zhu-xlab/GlobalBuildingAtlas",
+    "url": "https://github.com/zhu-xlab/GlobalBuildingAtlas",
+    "description":
+    "GlobalBuildingAtlas: an open global and complete dataset of building polygons, heights and LoD1 3D models",
+    "stars": "1,573",
+    "language": "Python",
+    "timeframe": "weekly"
+}, {
+    "name": "mindsdb/mindsdb",
+    "url": "https://github.com/mindsdb/mindsdb",
+    "description":
+    "Federated query engine for AI - The only MCP Server you'll ever need",
+    "stars": "37,906",
+    "language": "Python",
+    "timeframe": "weekly"
+}, {
+    "name": "OpenBMB/VoxCPM",
+    "url": "https://github.com/OpenBMB/VoxCPM",
+    "description":
+    "VoxCPM: Tokenizer-Free TTS for Context-Aware Speech Generation and True-to-Life Voice Cloning",
+    "stars": "2,902",
+    "language": "Python",
+    "timeframe": "weekly"
+}, {
+    "name": "google/adk-samples",
+    "url": "https://github.com/google/adk-samples",
+    "description":
+    "A collection of sample agents built with Agent Development Kit (ADK)",
+    "stars": "7,603",
+    "language": "Python",
+    "timeframe": "weekly"
+}, {
+    "name": "infiniflow/ragflow",
+    "url": "https://github.com/infiniflow/ragflow",
+    "description":
+    "RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs",
+    "stars": "69,882",
+    "language": "Python",
+    "timeframe": "weekly"
+}, {
+    "name": "SkyworkAI/SkyReels-V2",
+    "url": "https://github.com/SkyworkAI/SkyReels-V2",
+    "description": "SkyReels-V2: Infinite-length Film Generative model",
+    "stars": "5,192",
+    "language": "Python",
+    "timeframe": "weekly"
+}, {
+    "name": "cheahjs/free-llm-api-resources",
+    "url": "https://github.com/cheahjs/free-llm-api-resources",
+    "description":
+    "A list of free LLM inference resources accessible via API.",
+    "stars": "7,270",
+    "language": "Python",
+    "timeframe": "weekly"
+}, {
+    "name": "GoogleCloudPlatform/agent-starter-pack",
+    "url": "https://github.com/GoogleCloudPlatform/agent-starter-pack",
+    "description":
+    "Ship AI Agents to Google Cloud in minutes, not months. Production-ready templates with built-in CI/CD, evaluation, and observability.",
+    "stars": "4,693",
+    "language": "Python",
+    "timeframe": "weekly"
+}]

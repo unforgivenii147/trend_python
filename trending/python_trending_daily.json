@@ -1,0 +1,106 @@
+[{
+    "name": "HKUDS/DeepCode",
+    "url": "https://github.com/HKUDS/DeepCode",
+    "description":
+    "\"DeepCode: Open Agentic Coding (Paper2Code & Text2Web & Text2Backend)\"",
+    "stars": "12,462",
+    "language": "Python",
+    "timeframe": "daily"
+}, {
+    "name": "virattt/ai-hedge-fund",
+    "url": "https://github.com/virattt/ai-hedge-fund",
+    "description": "An AI Hedge Fund Team",
+    "stars": "42,968",
+    "language": "Python",
+    "timeframe": "daily"
+}, {
+    "name": "theOehrly/Fast-F1",
+    "url": "https://github.com/theOehrly/Fast-F1",
+    "description":
+    "FastF1 is a python package for accessing and analyzing Formula 1 results, schedules, timing data and telemetry",
+    "stars": "4,078",
+    "language": "Python",
+    "timeframe": "daily"
+}, {
+    "name": "public-apis/public-apis",
+    "url": "https://github.com/public-apis/public-apis",
+    "description": "A collective list of free APIs",
+    "stars": "384,936",
+    "language": "Python",
+    "timeframe": "daily"
+}, {
+    "name": "Asabeneh/30-Days-Of-Python",
+    "url": "https://github.com/Asabeneh/30-Days-Of-Python",
+    "description":
+    "30 days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days. This challenge may take more than 100 days, follow your own pace. These videos may help too: https://www.youtube.com/channel/UC7PNRuno1rzYPb1xLa4yktw",
+    "stars": "53,779",
+    "language": "Python",
+    "timeframe": "daily"
+}, {
+    "name": "QwenLM/Qwen-Agent",
+    "url": "https://github.com/QwenLM/Qwen-Agent",
+    "description":
+    "Agent framework and applications built upon Qwen>=3.0, featuring Function Calling, MCP, Code Interpreter, RAG, Chrome extension, etc.",
+    "stars": "12,677",
+    "language": "Python",
+    "timeframe": "daily"
+}, {
+    "name": "kijai/ComfyUI-WanVideoWrapper",
+    "url": "https://github.com/kijai/ComfyUI-WanVideoWrapper",
+    "description": "",
+    "stars": "5,559",
+    "language": "Python",
+    "timeframe": "daily"
+}, {
+    "name": "thinking-machines-lab/tinker-cookbook",
+    "url": "https://github.com/thinking-machines-lab/tinker-cookbook",
+    "description": "Post-training with Tinker",
+    "stars": "2,522",
+    "language": "Python",
+    "timeframe": "daily"
+}, {
+    "name": "paperless-ngx/paperless-ngx",
+    "url": "https://github.com/paperless-ngx/paperless-ngx",
+    "description":
+    "A community-supported supercharged document management system: scan, index and archive all your documents",
+    "stars": "34,916",
+    "language": "Python",
+    "timeframe": "daily"
+}, {
+    "name": "RVC-Boss/GPT-SoVITS",
+    "url": "https://github.com/RVC-Boss/GPT-SoVITS",
+    "description":
+    "1 min voice data can also be used to train a good TTS model! (few shot voice cloning)",
+    "stars": "53,195",
+    "language": "Python",
+    "timeframe": "daily"
+}, {
+    "name": "AUTOMATIC1111/stable-diffusion-webui",
+    "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "description": "Stable Diffusion web UI",
+    "stars": "158,990",
+    "language": "Python",
+    "timeframe": "daily"
+}, {
+    "name": "Anjok07/ultimatevocalremovergui",
+    "url": "https://github.com/Anjok07/ultimatevocalremovergui",
+    "description": "GUI for a Vocal Remover that uses Deep Neural Networks.",
+    "stars": "22,783",
+    "language": "Python",
+    "timeframe": "daily"
+}, {
+    "name": "KurtBestor/Hitomi-Downloader",
+    "url": "https://github.com/KurtBestor/Hitomi-Downloader",
+    "description":
+    "\ud83c\udf70 Desktop utility to download images/videos/music/text from various websites, and more.",
+    "stars": "26,873",
+    "language": "Python",
+    "timeframe": "daily"
+}, {
+    "name": "yt-dlp/yt-dlp",
+    "url": "https://github.com/yt-dlp/yt-dlp",
+    "description": "A feature-rich command-line audio/video downloader",
+    "stars": "138,395",
+    "language": "Python",
+    "timeframe": "daily"
+}]

@@ -1,0 +1,51 @@
+50 most active py repos
+Emvista/TextMine-EGC-2026	Dépôt de l'équipe Mokipo_ suite à notre participation au Défi TextMine / EGC 2026 sur I'identification des acronymes dans des textes réglementaires ferroviaires	public	2025-12-18T11:04:19Z
+nationalarchives/ds-caselaw-privileged-api	An API to the National Archives Find Case Law service	public	2025-12-18T11:04:20Z
+YKN1/Dishost	A powerful and flexible IP range scanner with configurable health checks.	public	2025-12-18T11:04:20Z
+Songdi-Deng/English-coach	Simulation Exercise	public	2025-12-18T11:04:20Z
+shritish20/V		public	2025-12-18T11:04:20Z
+Ramoniswack/Tkinter-AI-GUI		public	2025-12-18T11:04:20Z
+silsil40/upbit	코인관련	public	2025-12-18T11:04:20Z
+kchi7490/sec-crypto-scraper		public	2025-12-18T11:04:20Z
+gruffsy/hibernian		public	2025-12-18T11:04:19Z
+JoseAP02/Font-Downloader	A powerful CLI tool to download and install Google Fonts effortlessly. Supports bulk downloads, interactive variant selection, auto-installation, and works on Windows, Linux, and macOS.	public	2025-12-18T11:04:17Z
+Chizzy0428/stock_market_prediction		public	2025-12-18T11:04:18Z
+NFNC20/cybersecurity-mini-projects	Small cybersecurity projects created during my studies	public	2025-12-18T11:04:17Z
+anka009/polar_bild_count1.1		public	2025-12-18T11:04:16Z
+ppfdalerts/ppfd-alerts	PPFD alerts scripts + public static leaderboard (Pages in /docs)	public	2025-12-18T11:04:14Z
+sparshshivhare2007-pixel/string-session		public	2025-12-18T11:04:15Z
+ChetanFTW/SignLanguage_to_speech	System that translates sign language gestures into written text and spoken audio, enabling real-time communication between deaf or hard-of-hearing individuals and non–sign language users.	public	2025-12-18T11:04:16Z
+HamzaHindo/Expense-Tracker		public	2025-12-18T11:04:15Z
+mcjkurz/histfig	A simple chatbot application for simulating historical/fictional figures and having conversations with them. Uses RAG for more accurate and stylistically aligned responses.	public	2025-12-18T11:04:15Z
+mpg-age-bioinformatics/jawm_git_test	Mock repo for jawm <git> functionality testing	public	2025-12-18T11:04:14Z
+Slayingripper/SL1-2		public	2025-12-18T11:04:15Z
+Lavanyatj/HashMap		public	2025-12-18T11:04:13Z
+SowjanyaMaddhipatla/Heart-Rate-Signal-Processing-System-and-Dashboard		public	2025-12-18T11:04:14Z
+Ruslex1234/tibia-target-exp-tracker		public	2025-12-18T11:04:13Z
+MayurVaishnav15/PythonProjects	This is a repository for Python Projects	public	2025-12-18T11:04:12Z
+wonderfau1t/ppv-backend		public	2025-12-18T11:04:13Z
+sandraschi/robotics-mcp		public	2025-12-18T11:04:13Z
+lmmx/fieldtricks	Testing some tricks to do with Pydantic model fields and fieldrouter	public	2025-12-18T11:04:11Z
+carrier-io/performance_email_notification	Function for performance email notifications	public	2025-12-18T11:04:13Z
+yevhensrv/telegram-crm		public	2025-12-18T11:04:11Z
+kirantushar10/CI-CD-With-Docker-Hub		public	2025-12-18T11:04:08Z
+HyperKuvid-Labs/muon_exps	High-performance CUDA implementation of Muon optimizer for LLM training. Features Newton-Schulz polar decomposition, cuBLAS acceleration, and transpose optimization for 8x FLOP savings on transformer FFN layers. Benchmarked on NVIDIA A100 with Llama 3.1 8B architectures (4096×11008 weights).	public	2025-12-18T11:04:09Z
+ndejongSPN/RSS_Affiliate		public	2025-12-18T11:04:10Z
+Nqjn/ORR		public	2025-12-18T11:04:07Z
+nopheros/nopheros-listener-dashboard-main		public	2025-12-18T11:04:08Z
+arpit-suviksan02/telegram-group-creation		public	2025-12-18T11:04:29Z
+yulia-applied-ai/ai-text-analyzer	LLM-based text analysis tool: sentiment, key ideas, summarization	public	2025-12-18T11:04:08Z
+futuroptimist/futuroptimist		public	2025-12-18T11:04:09Z
+iobis/metabarcoding-feed		public	2025-12-18T11:04:06Z
+Sparrow-0701/Quant-Lab		public	2025-12-18T11:04:07Z
+thwisse/akademik-ka-platformu	Akademik literatürü yapay zeka ile tarayan, analiz eden ve görselleştiren hibrit karar destek sistemi. Bu platform; ArXiv API, Web Scraping, NLP ve Ağ Analizi tekniklerini hibrit bir mimaride birleştirerek araştırmacılara güçlü bir karar destek sistemi sunar.	public	2025-12-18T11:04:06Z
+ojayWillow/multi-agent-data-analysis	Production-ready multi-agent data analysis system. Following 4-week roadmap with Researcher (AI) providing implementations. Track: ExecutionContext, Agents, Workers, Circuit Breaker, Error Handling. Built with Python, pytest, pydantic.	public	2025-12-18T11:04:06Z
+lmmx/fieldrouter	Helpers for modelling routes in highly nested structured data	public	2025-12-18T11:04:07Z
+HONEY-SUNMX/stock-trading-expert		public	2025-12-18T11:04:06Z
+gl-hashimoto/manga-image-extractor		public	2025-12-18T11:04:06Z
+AAK-MBU/MBU_Journal_og_Rontgen_Aflevering_og_Journalisering	ATS	public	2025-12-18T11:04:06Z
+cjchandler/last_update_repo	last update for lots for projects. used in alarm script on python anywhere	public	2025-12-18T11:04:05Z
+valerio98-lab/fk_sync	I needed a tool that could run forward kinematics on specific robot links and feed those values in as end-effectors for RL policies. Nothing out there, so I decided to build it.	public	2025-12-18T11:04:06Z
+huseyineneserturk/Jobverse	İş trendleri analizi ile icgörüler sunan web projesi.	public	2025-12-18T11:04:04Z
+vvvkavita-collab/daily-dashboard	Offline Hindi Print & Digital News Rewriting Tool	public	2025-12-18T11:04:28Z
+bhardwajom002-source/GMSDHAMALA		public	2025-12-18T11:04:25Z

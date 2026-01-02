@@ -1,0 +1,8 @@
+#!/bin/sh
+echo "python repos with most stars in last 30 days"
+
+gh search repos "language:Python" \
+  --sort stars \
+  --order desc \
+  --created ">$(date -d '30 days ago' +%Y-%m-%d)" \
+  --limit 50

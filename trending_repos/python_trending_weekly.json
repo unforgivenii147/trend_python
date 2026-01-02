@@ -1,0 +1,106 @@
+[
+  {
+    "name": "resemble-ai/chatterbox",
+    "url": "https://github.com/resemble-ai/chatterbox",
+    "description": "SoTA open-source TTS",
+    "stars": "20,068",
+    "language": "Python",
+    "timeframe": "weekly"
+  },
+  {
+    "name": "rendercv/rendercv",
+    "url": "https://github.com/rendercv/rendercv",
+    "description": "CV/resume generator for academics and engineers, YAML to PDF",
+    "stars": "13,681",
+    "language": "Python",
+    "timeframe": "weekly"
+  },
+  {
+    "name": "anthropics/skills",
+    "url": "https://github.com/anthropics/skills",
+    "description": "Public repository for Agent Skills",
+    "stars": "31,231",
+    "language": "Python",
+    "timeframe": "weekly"
+  },
+  {
+    "name": "alexta69/metube",
+    "url": "https://github.com/alexta69/metube",
+    "description": "Self-hosted YouTube downloader (web UI for youtube-dl / yt-dlp)",
+    "stars": "11,742",
+    "language": "Python",
+    "timeframe": "weekly"
+  },
+  {
+    "name": "yichuan-w/LEANN",
+    "url": "https://github.com/yichuan-w/LEANN",
+    "description": "RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accurate, and 100% private RAG application on your personal device.",
+    "stars": "7,646",
+    "language": "Python",
+    "timeframe": "weekly"
+  },
+  {
+    "name": "xerrors/Yuxi-Know",
+    "url": "https://github.com/xerrors/Yuxi-Know",
+    "description": "\u7ed3\u5408LightRAG \u77e5\u8bc6\u5e93\u7684\u77e5\u8bc6\u56fe\u8c31\u667a\u80fd\u4f53\u5e73\u53f0\u3002 An agent platform that integrates a LightRAG knowledge base and knowledge graphs. Build with LangChain v1 + Vue + FastAPI, support DeepAgents\u3001MinerU PDF\u3001Neo4j \u3001MCP.",
+    "stars": "3,685",
+    "language": "Python",
+    "timeframe": "weekly"
+  },
+  {
+    "name": "ModelTC/LightX2V",
+    "url": "https://github.com/ModelTC/LightX2V",
+    "description": "Light Image Video Generation Inference Framework",
+    "stars": "1,650",
+    "language": "Python",
+    "timeframe": "weekly"
+  },
+  {
+    "name": "davila7/claude-code-templates",
+    "url": "https://github.com/davila7/claude-code-templates",
+    "description": "CLI tool for configuring and monitoring Claude Code",
+    "stars": "14,350",
+    "language": "Python",
+    "timeframe": "weekly"
+  },
+  {
+    "name": "allenai/olmocr",
+    "url": "https://github.com/allenai/olmocr",
+    "description": "Toolkit for linearizing PDFs for LLM datasets/training",
+    "stars": "16,542",
+    "language": "Python",
+    "timeframe": "weekly"
+  },
+  {
+    "name": "NanmiCoder/MediaCrawler",
+    "url": "https://github.com/NanmiCoder/MediaCrawler",
+    "description": "\u5c0f\u7ea2\u4e66\u7b14\u8bb0 | \u8bc4\u8bba\u722c\u866b\u3001\u6296\u97f3\u89c6\u9891 | \u8bc4\u8bba\u722c\u866b\u3001\u5feb\u624b\u89c6\u9891 | \u8bc4\u8bba\u722c\u866b\u3001B \u7ad9\u89c6\u9891 \uff5c \u8bc4\u8bba\u722c\u866b\u3001\u5fae\u535a\u5e16\u5b50 \uff5c \u8bc4\u8bba\u722c\u866b\u3001\u767e\u5ea6\u8d34\u5427\u5e16\u5b50 \uff5c \u767e\u5ea6\u8d34\u5427\u8bc4\u8bba\u56de\u590d\u722c\u866b | \u77e5\u4e4e\u95ee\u7b54\u6587\u7ae0\uff5c\u8bc4\u8bba\u722c\u866b",
+    "stars": "41,345",
+    "language": "Python",
+    "timeframe": "weekly"
+  },
+  {
+    "name": "Polymarket/agents",
+    "url": "https://github.com/Polymarket/agents",
+    "description": "Trade autonomously on Polymarket using AI Agents",
+    "stars": "1,305",
+    "language": "Python",
+    "timeframe": "weekly"
+  },
+  {
+    "name": "google-gemini/computer-use-preview",
+    "url": "https://github.com/google-gemini/computer-use-preview",
+    "description": "",
+    "stars": "2,404",
+    "language": "Python",
+    "timeframe": "weekly"
+  },
+  {
+    "name": "OpenDCAI/DataFlow",
+    "url": "https://github.com/OpenDCAI/DataFlow",
+    "description": "Easy Data Preparation with latest LLMs-based Operators and Pipelines.",
+    "stars": "1,981",
+    "language": "Python",
+    "timeframe": "weekly"
+  }
+]

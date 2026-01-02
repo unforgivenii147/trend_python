@@ -1,0 +1,19 @@
+name,url,description,stars,language,timeframe
+sansan0/TrendRadar,https://github.com/sansan0/TrendRadar,🎯 告别信息过载，AI 助你看懂新闻资讯热点，简单的舆情监控分析 - 多平台热点聚合+基于 MCP 的AI分析工具。监控35个平台（抖音、知乎、B站、华尔街见闻、财联社等），智能筛选+自动推送+AI对话分析（用自然语言深度挖掘新闻：趋势追踪、情感分析、相似检索等13种工具）。支持企业微信/个人微信/飞书/钉钉/Telegram/邮件/ntfy/bark/slack 推送，1分钟手机通知，无需编程。支持Docker部署⭐ 让算法为你服务，用AI理解热点,"39,254",Python,monthly
+MemoriLabs/Memori,https://github.com/MemoriLabs/Memori,"SQL Native Memory Layer for LLMs, AI Agents & Multi-Agent Systems","10,992",Python,monthly
+datawhalechina/hello-agents,https://github.com/datawhalechina/hello-agents,📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程,"9,774",Python,monthly
+anthropics/claude-quickstarts,https://github.com/anthropics/claude-quickstarts,A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API,"12,327",Python,monthly
+microsoft/magentic-ui,https://github.com/microsoft/magentic-ui,A research prototype of a human-centered web agent,"9,112",Python,monthly
+GoogleCloudPlatform/agent-starter-pack,https://github.com/GoogleCloudPlatform/agent-starter-pack,"Ship AI Agents to Google Cloud in minutes, not months. Production-ready templates with built-in CI/CD, evaluation, and observability.","4,693",Python,monthly
+ostris/ai-toolkit,https://github.com/ostris/ai-toolkit,The ultimate training toolkit for finetuning diffusion models,"8,213",Python,monthly
+trustedsec/social-engineer-toolkit,https://github.com/trustedsec/social-engineer-toolkit,The Social-Engineer Toolkit (SET) repository from TrustedSec - All new versions of SET will be deployed here.,"13,793",Python,monthly
+usestrix/strix,https://github.com/usestrix/strix,Open-source AI agents for penetration testing,"17,801",Python,monthly
+comfyanonymous/ComfyUI,https://github.com/comfyanonymous/ComfyUI,"The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface.","96,967",Python,monthly
+microsoft/call-center-ai,https://github.com/microsoft/call-center-ai,"Send a phone call from AI agent, in an API call. Or, directly call the bot from the configured phone number!","5,993",Python,monthly
+HKUDS/LightRAG,https://github.com/HKUDS/LightRAG,"[EMNLP2025] ""LightRAG: Simple and Fast Retrieval-Augmented Generation""","26,001",Python,monthly
+numz/ComfyUI-SeedVR2_VideoUpscaler,https://github.com/numz/ComfyUI-SeedVR2_VideoUpscaler,Official SeedVR2 Video Upscaler for ComfyUI,"1,540",Python,monthly
+lzhoang2801/OpCore-Simplify,https://github.com/lzhoang2801/OpCore-Simplify,A tool designed to simplify the creation of OpenCore EFI,"3,927",Python,monthly
+sierra-research/tau2-bench,https://github.com/sierra-research/tau2-bench,τ²-Bench: Evaluating Conversational Agents in a Dual-Control Environment,536,Python,monthly
+sgl-project/sglang,https://github.com/sgl-project/sglang,SGLang is a fast serving framework for large language models and vision language models.,"21,443",Python,monthly
+MetaCubeX/mihomo,https://github.com/MetaCubeX/mihomo,A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API.,"25,205",Python,monthly
+9001/copyparty,https://github.com/9001/copyparty,"Portable file server with accelerated resumable uploads, dedup, WebDAV, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file, no deps","39,174",Python,monthly

@@ -1,0 +1,51 @@
+py repos with most stars since 10 days ago
+apple/ml-sharp	Sharp Monocular View Synthesis in Less Than a Second	public	2025-12-18T11:03:38Z
+actionstatelabs/android-action-kernel		public	2025-12-18T10:37:57Z
+tombcato/clash-ip-checker	🤖Automated node IP risk checking and tagging tool for Clash (适用于 Clash 代理的自动化节点 IP 风险检查并重命名标记工具)	public	2025-12-18T10:46:21Z
+Maxteabag/sqlit	A user friendly TUI for SQL databases. Written in python. Supports SQL server, Mysql, PostreSQL and SQLite, Turso and more.	public	2025-12-18T11:01:03Z
+ZiHuixi/QQgroup-annual-report-analyzer	一个用于分析QQ群聊记录并生成年度热词报告的工具。支持热词发现、趣味统计、可视化报告生成等功能。	public	2025-12-18T09:35:56Z
+zai-org/GLM-ASR	GLM-ASR-Nano: A robust, open-source speech recognition model with 1.5B parameters	public	2025-12-18T08:23:00Z
+Tencent-Hunyuan/HY-WorldPlay	WorldPlay: Interactive World Modeling with Real-Time Latency and Geometric Consistency	public	2025-12-18T10:57:52Z
+karpathy/hn-time-capsule	Analyzing Hacker News discussions from a decade ago in hindsight with LLMs	public	2025-12-18T07:49:17Z
+FunAudioLLM/Fun-ASR	Fun-ASR is an end-to-end speech recognition large model launched by Tongyi Lab.	public	2025-12-18T11:03:38Z
+eliasjudin/oai-skills	The contents of /home/oai/skills in ChatGPT's code interpreter environment	public	2025-12-18T10:22:48Z
+HKUDS/AnyTool	"AnyTool: Universal Tool-Use Layer for AI Agents"	public	2025-12-18T10:40:13Z
+hugohe3/ppt-master	AI 驱动的 SVG 演示文稿生成系统，支持 PPT、小红书、朋友圈等多格式 | 15 个示例 | 229 页 | 生成可编辑的 ppt 格式	public	2025-12-18T10:52:09Z
+MAA-AI/MaaMCP	基于 MaaFramework 的 MCP 服务器 为 AI 助手提供 Android 设备和 Windows 桌面自动化能力	public	2025-12-18T11:01:03Z
+kallie45s/hyperliquid-trading-bot		public	2025-12-18T11:00:21Z
+YangJiiii/Disable-Call-Recording-BookRestore-	Use the bl_sbx exploit to hide the call-recording notification sound on iOS	public	2025-12-18T10:49:18Z
+Noumena-Network/nmoe	MoE training for Me and You and maybe other people	public	2025-12-18T10:36:20Z
+mosaico-labs/mosaico	Mosaico is the open-source data platform for Robotics and Physical AI	public	2025-12-18T10:50:54Z
+baidu/vLLM-Kunlun	vLLM Kunlun (vllm-kunlun) is a community-maintained hardware plugin designed to seamlessly run vLLM on the Kunlun XPU.	public	2025-12-18T03:11:23Z
+suyiiyii/AutoGLM-GUI	AutoGLM 的现代化 Web 图形界面 - 让 AI 自动化操作 Android 设备变得简单	public	2025-12-18T11:01:48Z
+stepfun-ai/PaCoRe	PaCoRe: Learning to Scale Test-Time Compute with Parallel Coordinated Reasoning	public	2025-12-18T02:00:07Z
+Aratako/T5Gemma-TTS	Multilingual TTS model with voice cloning and duration control, based on T5Gemma encoder-decoder LLM	public	2025-12-18T10:20:59Z
+NotAnyoneMe/ProxyChecker	HTTP, SOCKS4, SOCKS5 proxies checker with gui style	public	2025-12-16T23:38:57Z
+kijai/ComfyUI-SCAIL-Pose	ComfyUI nodes for SCAIL-Pose preprocessing	public	2025-12-18T10:12:22Z
+dsphper/lanhu-mcp	⚡ 需求分析效率提升 200%！首个为 AI 编程时代设计的团队协作 MCP 服务器，自动分析需求自动编写前后端代码，下载切图	public	2025-12-18T10:59:17Z
+MiniMax-AI/VTP	Towards Scalable Pre-training of Visual Tokenizers for Generation	public	2025-12-18T10:16:57Z
+alibaba-damo-academy/T2I-Distill	[Tech Report] Few-Step Distillation for Text-to-Image Generation: A Practical Guide	public	2025-12-18T10:11:32Z
+zai-org/RealVideo	A real-time streaming conversational video system that transforms text interactions into continuous, high-fidelity video responses using autoregressive diffusion.	public	2025-12-18T06:21:38Z
+NousResearch/nomos		public	2025-12-18T06:05:49Z
+hustvl/DiffusionDriveV2	DiffusionDriveV2: Reinforcement Learning-Constrained Truncated Diffusion Modeling in End-to-End Autonomous Driving	public	2025-12-18T09:14:08Z
+Dao-AILab/sonic-moe	Accelerating MoE with IO and Tile-aware Optimizations	public	2025-12-18T10:56:17Z
+samwho/llmwalk	Explore the answer-space of open LLMs	public	2025-12-18T02:41:54Z
+jwadow/kiro-openai-gateway	OpenAI-compatible API gateway for Kiro IDE (AWS CodeWhisperer). Use free Claude models with any OpenAI client.	public	2025-12-17T20:04:11Z
+lvgalvao/pipeline-api-bitcoin-com-databricks		public	2025-12-17T23:59:00Z
+gitpetyr/ppllocr	用于识别图形验证码的轻量级 OCR 库。目标上对标 Ddddocr，部分情况性能与准确度碾压 Ddddocr。	public	2025-12-18T07:55:42Z
+Futureppo/zaiis2api	无限使用Nano Banana，Nano Banana Pro，Gemini 3 Pro Preview，Claude Opus 4.5	public	2025-12-18T02:47:05Z
+GoogleCloudPlatform/ran-agent		public	2025-12-16T20:54:49Z
+facebookresearch/spider	A general physic-based retargeting framework.	public	2025-12-18T06:56:42Z
+YUHAI0/fin-agent	Fin-Agent 是一个基于 DeepSeek 等大模型和 Tushare 金融数据的智能金融分析代理。它能够通过自然语言交互，帮助用户查询股票行情、分析财务数据、获取市场指标、选股筛选以及策略回测，并提供投资参考建议。	public	2025-12-18T05:12:40Z
+ArtificialAnalysis/Stirrup	The lightweight framework for building agents	public	2025-12-18T01:03:29Z
+Hoantrbl/SeeTrek	See&Trek: Training-Free Spatial Prompting for Multimodal Large Language Model	public	2025-12-17T18:27:43Z
+BeichenDream/CVE-2025-55182-GodzillaMemoryShell		public	2025-12-18T06:05:16Z
+darkfiv/ReactExploitGUI		public	2025-12-18T05:23:33Z
+ZiadFrancis/ReinforcementTrading_Part_1		public	2025-12-18T05:39:37Z
+Vanyoo/realtime-subtitle	Real time translated subtitle powered by whisper for macOS	public	2025-12-17T17:50:54Z
+KlingTeam/SVG-T2I	Official PyTorch Implementation of "SVG-T2I: Scaling up Text-to-Image Latent Diffusion Model Without Variational Autoencoder".	public	2025-12-18T08:52:17Z
+xingfeng7788/docker-hub-proxy	一个轻量级、智能的 Docker 镜像加速与代理管理工具	public	2025-12-18T06:22:09Z
+girachawda/SnapchatMemoryDownloader	Download your snapchat memories straight to your external hard drive!	public	2025-12-18T05:36:00Z
+ralliesai/tenk	Chat with SEC filings for any investment question	public	2025-12-18T03:52:02Z
+GuobinZhangTJU/AI-NeuroAdvisor	We constructed the first multi-center neurosurgical workflow imaging dataset, and developed the AI-NeuroAdvisor intelligent surgical phase recognition system to achieve real-time accurate identification and feedback of neurosurgical procedural progress.	public	2025-12-18T06:01:47Z
+inclusionAI/AEnvironment	Standardized environment infrastructure for Agentic AI development.	public	2025-12-18T10:39:59Z

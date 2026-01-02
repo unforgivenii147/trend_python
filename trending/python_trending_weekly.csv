@@ -1,0 +1,15 @@
+name,url,description,stars,language,timeframe
+microsoft/VibeVoice,https://github.com/microsoft/VibeVoice,Open-Source Frontier Voice AI,"18,198",Python,weekly
+NVIDIA/cutile-python,https://github.com/NVIDIA/cutile-python,cuTile is a programming model for writing parallel kernels for NVIDIA GPUs,"1,550",Python,weekly
+datawhalechina/hello-agents,https://github.com/datawhalechina/hello-agents,📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程,"9,773",Python,weekly
+srbhr/Resume-Matcher,https://github.com/srbhr/Resume-Matcher,"Improve your resumes with Resume Matcher. Get insights, keyword suggestions and tune your resumes to job descriptions.","25,031",Python,weekly
+anthropics/claude-quickstarts,https://github.com/anthropics/claude-quickstarts,A collection of projects designed to help developers quickly get started with building deployable applications using the Claude API,"12,327",Python,weekly
+strands-agents/sdk-python,https://github.com/strands-agents/sdk-python,A model-driven approach to building AI agents in just a few lines of code.,"4,528",Python,weekly
+zhu-xlab/GlobalBuildingAtlas,https://github.com/zhu-xlab/GlobalBuildingAtlas,"GlobalBuildingAtlas: an open global and complete dataset of building polygons, heights and LoD1 3D models","1,573",Python,weekly
+mindsdb/mindsdb,https://github.com/mindsdb/mindsdb,Federated query engine for AI - The only MCP Server you'll ever need,"37,906",Python,weekly
+OpenBMB/VoxCPM,https://github.com/OpenBMB/VoxCPM,VoxCPM: Tokenizer-Free TTS for Context-Aware Speech Generation and True-to-Life Voice Cloning,"2,902",Python,weekly
+google/adk-samples,https://github.com/google/adk-samples,A collection of sample agents built with Agent Development Kit (ADK),"7,603",Python,weekly
+infiniflow/ragflow,https://github.com/infiniflow/ragflow,RAGFlow is a leading open-source Retrieval-Augmented Generation (RAG) engine that fuses cutting-edge RAG with Agent capabilities to create a superior context layer for LLMs,"69,882",Python,weekly
+SkyworkAI/SkyReels-V2,https://github.com/SkyworkAI/SkyReels-V2,SkyReels-V2: Infinite-length Film Generative model,"5,192",Python,weekly
+cheahjs/free-llm-api-resources,https://github.com/cheahjs/free-llm-api-resources,A list of free LLM inference resources accessible via API.,"7,270",Python,weekly
+GoogleCloudPlatform/agent-starter-pack,https://github.com/GoogleCloudPlatform/agent-starter-pack,"Ship AI Agents to Google Cloud in minutes, not months. Production-ready templates with built-in CI/CD, evaluation, and observability.","4,693",Python,weekly
